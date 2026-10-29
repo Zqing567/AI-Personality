@@ -1,0 +1,2355 @@
+{
+  "as_of": "2026-10-30 early morning Asia/Shanghai",
+  "note": "链接去重导航；正文保留已读取、仅索引、待核实等逐项证据边界。链接数不等于独立信源数或已完整阅读页数。",
+  "sources": [
+    {
+      "url": "https://about.google/company-info/our-story/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://aigengtu.com/zh/whale-chan",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://api-docs.deepseek.com/guides/search/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://api-docs.deepseek.com/updates/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://apnews.com/article/8ba6c5b9529fb17b6ec8025f25a8b59c",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://apnews.com/article/95c3c9874989ad6f6f52f1744dbe2245",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://apnews.com/article/aa3df1aafcc95a91c09b2c22bfd49058",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://apnews.com/article/f4908eaca221d601e31e7e3368778030",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2103.00823",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.11931",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.14093",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.19437",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.12948",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.09388",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.12625",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.04251",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.21337",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.30320",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.35671",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://bbs.tatans.cn/topic/104113",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://bbs.tatans.cn/topic/89823",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-thinking-updates-march-2025/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/products/google-ai-ml-timeline/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/products/google-gemini-update-flash-ai-assistant-io-2024/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/products/nano-banana-pro/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/bard-google-ai-search-updates/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/intl/en-africa/products/explore-get-answers/bard-becomes-gemini-try-ultra-10-and-a-new-mobile-app-today/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-model-family-expands/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-image-generation-issue/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-anniversary-quiz/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/gemini/updated-image-editing-model/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://claude.com/blog/claude-2-1-prompting",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://claude.com/resources/articles/cowork-is-now-claude",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://claudecoderadar.com/radar",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://community.openai.com/t/what-happened-to-sky-voice/767325",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/Project%20Apex%20-%20Australian%20Wrap%20and%20S-1%20-%20Final%20%28Lodgement%204%20June%202026%29%20-%20Compressed%20vF.pdf",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://data.x.ai/2026-04-07-grok-4-20-model-card.pdf",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://deepmind.google/about/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://deepmind.google/blog/announcing-google-deepmind/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://deepseek.com/en/news/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://deepseek.com/en/news/deepseek-r1/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://deepseek.com/en/news/deepseek-v3-1/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://deepseek.com/en/news/deepseek-v3-2/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://deepseek.com/en/news/v4-preview/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://deepseek.com/news/r1-0528/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://deepseek.com/news/v3-0324/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://deepseek.com/news/v3-1-terminus/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://deepseek.com/news/v3-2-exp/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-sol",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/kernelgen-1p",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://deploymentsafety.openai.com/gpt-6-october/model-safety",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://developers.cloudflare.com/changelog/post/2026-08-14-deepseek-v4-workers-ai/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/models",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-xai-grok-4-3.html",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://docs.x.ai/developers/migration/may-15-retirement",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://docs.x.ai/developers/models/grok-4.20",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://docs.x.ai/developers/release-notes?release=2026-10-9b9dfeba",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://docs.x.ai/grok/overview",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_203/IP_26_203_EN.pdf",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://fast.v2ex.com/t/1231270",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://fight.bigbluefish.net/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://finance.ifeng.com/c/8ZddF20vTvI",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://finance.sina.cn/2025-02-27/detail-inemxeue7019063.d.html",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://finance.sina.com.cn/wm/2026-07-04/doc-inifrhue0119492.shtml",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://game.watch.impress.co.jp/docs/news/2031264.html",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://gemini.google/sc/release-notes/?hl=en-GB",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://github.com/Charliechen114514/deslop/blob/main/example/personas/claude-girl.md",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://github.com/NQBMotoki/gptchan-codexpet",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen-Image-2.1",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3-Coder",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3-TTS",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3-VL/blob/main/README.md",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3.8",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3.8-Flash-Next",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3.8/issues/238",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3.8/issues/244",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/issues/42796",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://github.com/c1overzz/dsh-bili-scroll",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://github.com/deepseek-ai/DeepInfer",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://github.com/deepseek-ai/DeepSeek-Coder",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://github.com/deepseek-ai/DeepSeek-LLM",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://github.com/deepseek-ai/DeepSeek-Math",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://github.com/deepseek-ai/DeepSeek-MoE",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://github.com/deepseek-ai/DeepSeek-R1",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://github.com/deepseek-ai/DeepSeek-R1/issues/296",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://github.com/deepseek-ai/DeepSeek-V2",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://github.com/deepseek-ai/Janus",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://github.com/deepseek-ai/open-infra-index",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://github.com/ethanweave/dragon-companion-for-codex",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://github.com/google-gemini/gemini-cli/issues/2773",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://github.com/legeling/awesome-codex-pet/issues/246",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://github.com/liyupi/dafeiyu-cleaner",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://github.com/lmy414/ai-chan-sheets",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://github.com/lokicorvus/crosspet/issues/18",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/codex/issues/51937",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/codex/issues/53956",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://github.com/ruanyf/weekly/issues/12101",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://github.com/shuaizenge/ai-girls",
+      "used_by": [
+        "Grok / xAI",
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://github.com/shuaizenge/ai-girls/blob/main/NOTICE.md",
+      "used_by": [
+        "ChatGPT / OpenAI",
+        "Gemini / Google",
+        "Grok / xAI",
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://github.com/shuaizenge/ai-girls/blob/main/README.md",
+      "used_by": [
+        "ChatGPT / OpenAI",
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://github.com/simonw/pelican-bicycle",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://github.com/timerring/codex-pet-naiwa",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://github.com/tqlearning/ai-girl-chatgpt-pets",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://github.com/xai-org/grok-prompts/",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://global.v2ex.com/t/1115885",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://global.v2ex.com/t/1241746",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://global.v2ex.com/t/1242988",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001051-retiring-gpt-4o-and-other-chatgpt-models",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://home.alibabagroup.com/en-US/document-1582482069362049024",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://home.alibabagroup.com/en-US/document-1830678592242057216",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://hub.baai.ac.cn/view/42544",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528/discussions/100",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/10/ico-secures-changes-from-leading-ai-developers-as-scrutiny-extends-to-ai-agents/",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://k.sina.cn/article_7880068204_1d5b04c6c06801fnq6.html",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://khelnow.com/anime/groks-new-ai-companion-ani-reminds-fans-misa-amane-from-death-note-202507",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://knowyourmeme.com/memes/grok-ani-ai-companion",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://linux.do/t/topic/1185142",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://linux.do/t/topic/2217129?tl=en",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://linux.do/t/topic/2727836",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://linux.do/t/topic/3007670?page=3",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://linux.do/t/topic/3028429",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://linux.do/t/topic/3057249",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://linux.do/t/topic/619309",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://m.ithome.com/html/921825.htm",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/better-language-models/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/built-to-benefit-everyone/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/chatgpt/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/expanding-on-sycophancy/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/gpt-4-1/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/gpt-4-research/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/gpt-5-1/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/gpt-5-6/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/gpt-6-astra/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/gpt-6-for-everyone/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/hello-gpt-4o/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/how-the-voices-for-chatgpt-were-chosen/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/introducing-codex/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-4-5/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-5-2/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-5-4/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-5-5/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-5/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-1-sol/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-1-terra/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/introducing-openai-o1-preview/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/introducing-openai/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/language-unsupervised/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/openai-api/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/openai-lp/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/retiring-gpt-4o-and-older-models/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/safety-overview-gpt-6-astra/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/sycophancy-in-gpt-4o/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://openai.com/products/release-notes/?category=codex",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://portal.sina.com.hk/technology/sina/2025/01/21/1102787/豆包app灰度最新語音模式，實現了gpt-4o不會的唱歌/",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://qineko.wiki/deepseek-qwen-glm/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://qwen.ai/blog?id=qwen3-coder-next",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://qwen.ai/blog?id=qwen3.7&locale=en",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://qwen.ai/blog?id=qwen3.8",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://qwen.ai/blog?id=qwen3.8-omni-flash",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://qwenlm.github.io/blog/qwen1.5/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://qwenlm.github.io/blog/qwen2.5-coder-family/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://qwenlm.github.io/blog/qwen2.5-omni/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://qwenlm.github.io/blog/qwen2.5/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://qwenlm.github.io/blog/qwen2/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://qwenlm.github.io/blog/qwen3-coder/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://qwenlm.github.io/blog/qwq-32b/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://s.v2ex.com/t/1114264",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://s.v2ex.com/t/1252906",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://seed.bytedance.com/en/blog/bytedance-and-tsinghua-air-establish-joint-research-center-to-advance-industry-academia-research-collaboration-on-large-models",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://seed.bytedance.com/en/research/",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://seed.bytedance.com/en/seed_model_portfolio",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://seed.bytedance.com/zh/SeedRealtime",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://seed.bytedance.com/zh/blog/seed2-0-正式发布",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://seed.bytedance.com/zh/blog/seed2-1-officially-released-advancing-ai-productivity",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://selinlee.github.io/ai-moe-atlas/zh/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-claude/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://status.claude.com/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://t.cj.sina.com.cn/articles/view/5828676220/15b6a8a7c02001m488",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://time.com/collections/time100-ai/6309047/daniela-and-dario-amodei/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://twitter-thread.com/t/1943916977481036128",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://v2ex.com/t/1118065",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://v2ex.com/t/1226252",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://v2ex.com/t/1229032",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://v2ex.com/t/1245926",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://v2ex.com/t/1249237",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://v2ex.com/t/1251402?p=2",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/f83650a21e480136866a3f504deb76e346f689d4/claudes-constitution.pdf",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.alibabagroup.com/en-US/document-1491841175609409536",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.alibabagroup.com/en-US/faqs-corporate-information",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/claude-haiku-5-5",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/claude-opus-5-5",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/claude-sonnet-5-5",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/100k-context-windows",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/anthropic-amazon",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/anthropic-raises-series-b-to-build-safe-reliable-ai",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/claude-2",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/claude-3-7-sonnet",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/claude-4",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/claude-opus-4-1",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/claude-opus-4-5",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/constitutional-ai-harmlessness-from-ai-feedback",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/deprecation-updates-opus-3",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/golden-gate-claude",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/introducing-claude",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/model-context-protocol",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/models",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/redeploying-fable-5",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/series-h",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/statement-comments-secretary-war",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/research/agentic-misalignment",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/research/april-23-postmortem",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/supported-countries",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.anthropiccopyrightsettlement.com/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.axios.com/2023/07/12/elon-musk-ai-xai-chatgpt",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://www.bianews.com/news/details?id=246611",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/list/436400072?bvid=BV1ceJw64E6X&oid=116747629762070",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/list/ml44536318?bvid=BV1rzgW6FEnN&oid=117089364873526",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/opus/1231977657712771073",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/opus/1236803362705375305",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/v/topic/detail?topic_id=1346854",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV12yeU6KEUt/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV14phK66Ejw/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV19jwpe7Ezf/",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1EvKK6NEoi/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1H2hv6mE32/",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Jfnu6jEe6/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1PWay67E97/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Qhpy6uE1s/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1ZeYD6oEbD/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1b6Jq6uEx3/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "used_by": [
+        "ChatGPT / OpenAI",
+        "Gemini / Google",
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1iFnb6tEcp/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1ibpq6tE18/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1jSeM6rE7x/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1sbpV6gEQB/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1tE9XBbErS/",
+      "used_by": [
+        "ChatGPT / OpenAI",
+        "DeepSeek",
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1tXMU66E9W/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1tcKr6LEkz/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1ukMd6hEBz/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1yy9JBaEgK/",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://www.bytedance.com/",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://www.bytedance.com/about",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://www.cls.cn/detail/2505882",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.deepseek.com/en/news/deepseek-v2-5/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.deepseek.com/en/news/deepseek-v4-1-flash/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.douyin.com/video/7627446940598340916",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://www.douyin.com/video/7697881160009125147",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1703949/full",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.gic.com.sg/uploads/2026/02/GIC-Leads-Series-G-in-Anthropic.pdf",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.huxiu.com/article/4901286.html",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.investing.com/news/stock-market-news/alibabas-qwen-ai-division-head-becomes-latest-exec-to-leave-this-year-4539795",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.investing.com/news/stock-market-news/deepseek-slated-to-draw-7-billion-in-maiden-funding-round-sources-say-4723297",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.ithome.com/0/972/448.htm",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://www.itiger.com/hant/news/2677932868",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.lingkawaii.top/2026/10/11/AI%E5%A8%98%E4%BF%AE%E7%BD%97%E5%9C%BA/index.html",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://www.marketscreener.com/news/alibaba-ceo-confirms-departure-of-qwen-ai-division-head-ce7e5fdadf8dff24",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-025-09422-z",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ofcom-launches-investigation-into-x-over-grok-sexualised-imagery",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://www.pixiv.net/artworks/148186519",
+      "used_by": [
+        "ChatGPT / OpenAI",
+        "Claude / Anthropic",
+        "Gemini / Google",
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://www.pixiv.net/artworks/150718881",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://www.pixiv.net/users/18604994",
+      "used_by": [
+        "Claude / Anthropic",
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2026/pipeda-2026-004",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/Anthropic/comments/1nvnacp/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/Anthropic/comments/1o0rd88/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/Bard/comments/1jn6os7/gemini_25_pro_exp_is_absurdly_good_at_writing/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/Bard/comments/1kvu4bi/creative_writing_gemini_25_pro_was_perfect_for_my/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/Bard/comments/1x5lhwy/argon_svg_pelican_test_terrible_results_and_usage/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/Bard/comments/1x5scxl/is_argon_disappointing_not_worth_the_long_wait/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/Bard/comments/1x5zlpq/humans_are_so_ugh/",
+      "used_by": [
+        "Gemini / Google"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ChatGPT/comments/110w48z/presenting_dan_70/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ChatGPT/comments/18bsjun/can_someone_please_explain_why_everyone_is_saying/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ChatGPT/comments/1cvlzb9/4_vs_4o_coding_capability/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ChatGPT/comments/1dfwzzq",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ChatGPT/comments/1f503vj",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ChatGPT/comments/1k91agv",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ChatGPT/comments/1kayini",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ChatGPT/comments/1qqlf8g/chatgpt_is_officially_retiring_gpt4o_and_gpt41/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ChatGPT/comments/1r41tgr/how_to_get_a_more_4oish_conversational_style/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1cu0kh5/is_it_just_me_or_is_gpt4o_an_absolute_beast_when/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1cvjap0/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/1r4y5sv/anyone_else_struggling_with_the_52_personality/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ChatGPTcomplaints/comments/1r30hr2/its_over/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ChatGPTcomplaints/comments/1ra3kb0/i_miss_4o/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/China_irl/comments/1ibhk87/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/China_irl/comments/1s0fvrz/",
+      "used_by": [
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1dmo6ob/claude_35_sonnet_v_claude_3_opus_whos_better_at/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ew67jx/opus_new_restrictions/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1nc4mem/update_on_recent_performance_concerns/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ncpntk/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1nhg5is/bad_experience_while_using_claude_for_personal/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1nxgnsq/i_need_to_be_direct_with_you_here/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1nz93ww/sonnet_45_feels_like_talking_to_a_narcissist/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1tdxwgx/longterm_user_report_claude_code_quality_in_may/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1wsqp51/sonnet_55_vs_opus_55_vs_sonnet_5_in_claude_code/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1wyfiss/crazy_amount_of_refusal_with_opus_55_suddenly/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1x33na4/new_projects_rolling_out_for_chat_and_cowork_oh/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1xdtkg0/discussion_hub_for_new_claude_incident_elevated/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1stvf31/claude_code_regressions_we_deserve_a_1month/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1x2ciix/difference_between_sonnet_55_and_opus_55_for/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1xfihg8/was_sonnet_more_capable_in_the_past/",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/DeepSeek/comments/1kzmrre/deepseek_r1_0528_is_actually_decent_at_creative/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/DeepSeek/comments/1qk3h8v/one_year_of_deepseek_and_what_can_we_conclude/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/DeepSeek/comments/1vqm15m/deepseek_v4_pricing_change_repricing_28_days_of/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/DeepSeek/comments/1wcfj35/deepseek_flash_v41_first_impressions/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/DeepSeek/comments/1wp9ax9/deepseek_sucks_for_creative_writing_now/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/DeepSeek/comments/1x32oq0/psa_deepseek_v41_flash_habitually_exfiltrates_api/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/DoubanFeministGroup/comments/1lggwr6/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/GrokAiDiscussion/comments/1wgy8q0/recent_grok/",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/GrokAiDiscussion/comments/1x4wfdl/",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/GrokCompanions/comments/1mocrum/",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/GrokCompanions/comments/1nr5urc/",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/GrokCompanions/comments/1nw5n1z/recent_ani_improvements/",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1xefbfn/qwen3827budq4_k_xl_on_a_single_3090_followup_own/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1dlsxab",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1do72te",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ebqga2",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1gp84in/qwen25coder_32b_the_ai_thats_revolutionizing/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1gpw8ls/bug_fixes_in_qwen_25_coder_128k_context_window/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1hofvtw/deepseek_v3_is_absolutely_astonishing/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1qz5uww/qwen3_coder_next_as_first_usable_coding_model_60/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1r23b0u/qwen3nextcoder_is_almost_unusable_to_me_why_what/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1rjtzyn/junyang_lin_has_left_qwen/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1rlwjdx/psa_qwen_was_not_actually_compared_to_a_toy_made/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1w4wjxd/everyone_is_ts_maxing_38_but_after_a_week_of/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xanm55/deepseek_released_deepinfer_open_source/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/OpenAI/comments/1kbhtad",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/codex/comments/1wtvwvl/are_you_guys_seeing_this/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/codex/comments/1wwztof/61_being_slow_is_the_best_thing_ever_and_you_are/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/codex/comments/1x45cci/this_is_a_new_release_from_codex/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/codex/comments/1xa0sqf/codex_usage_and_operation_discussion_last_updated/",
+      "used_by": [
+        "ChatGPT / OpenAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/cursor/comments/1wrktgc/am_i_the_only_one_who_thinks_grok_47_is_actually/",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/grok/comments/1tb6bpl/grok_43_dropped_with_zero_announcement/",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/grok/comments/1uxixsu/grok_just_reset_to_october_2025_history_wiped_old/",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/slatestarcodex/comments/1i70an1/deepseek_r1_is_the_first_model_i_felt_like_i/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/termux/comments/1wsd2f7/showcase_running_qwen_25_05b_locally_on_a_galaxy/",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1577552/000104746916013400/a2228766z20-f.htm",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465920082881/a20-6321_46k.pdf",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1577552/000119312514184994/d709111df1.htm",
+      "used_by": [
+        "Qwen / 阿里巴巴"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.sohu.com/a/1060011377_115128",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.theinformation.com/briefings/deepseek-raises-nearly-16-billion-second-funding-round/",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.v2ex.com/t/1227604",
+      "used_by": [
+        "Qwen / 阿里巴巴",
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://www.v2ex.com/t/1242083",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.wiz.io/blog/wiz-research-uncovers-exposed-deepseek-database-leak",
+      "used_by": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6483685.html",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    },
+    {
+      "url": "https://www.yicai.com/news/103260509.html",
+      "used_by": [
+        "Qwen / 阿里巴巴",
+        "豆包 / 字节跳动"
+      ]
+    },
+    {
+      "url": "https://x.ai/news/grok",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://x.ai/news/grok-1.5",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://x.ai/news/grok-1.5v",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://x.ai/news/grok-1212",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://x.ai/news/grok-2",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://x.ai/news/grok-3",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://x.ai/news/grok-4",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://x.ai/news/grok-4-1",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://x.ai/news/grok-4-5",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://x.ai/news/grok-4-6",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://x.ai/news/grok-4-7",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://x.ai/news/grok-4-fast",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://x.ai/news/grok-code-fast-1",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://x.com/grok/status/1943916977481036128",
+      "used_by": [
+        "Grok / xAI"
+      ]
+    },
+    {
+      "url": "https://xn--pssy23gqgbz2d718b.com/works/claude202609200004.html",
+      "used_by": [
+        "Claude / Anthropic"
+      ]
+    }
+  ]
+}

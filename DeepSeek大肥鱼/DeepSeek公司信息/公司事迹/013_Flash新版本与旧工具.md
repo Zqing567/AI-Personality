@@ -12,3 +12,9 @@
 
 ---
 本卡中的“大肥鱼”是本项目的虚构拟人角色，不等同于梁文锋本人或 DeepSeek 员工的真实人格。除明示引用外，剧情与对白均为创作建议。
+
+### 2026-10-30增补｜这里确有“用户要求改变退役计划”的官方证据
+
+本轮重新核对：9月10日新闻页仍留“9月14日将Pro请求转往Flash”的旧计划；**现行API日志同段明确写因用户需求继续提供V4 Pro API、计费不变，未来变动另行通知**。[旧发布页](https://www.deepseek.com/en/news/deepseek-v4-1-flash/)、[修订日志](https://api-docs.deepseek.com/updates/)。因此本卡原有冲突处理正确；不能因重读旧新闻就改回“Pro已经下线”。旧Flash/Flash Vision Exp别名的转路由是另一件事。
+
+写作用户同期希望能选旧模型，有人怀念R1，也有人觉得V4 Pro最好。[创作讨论](https://www.reddit.com/r/DeepSeek/comments/1wp9ax9/deepseek_sucks_for_creative_writing_now/)。这能说明保留选择的价值，却不证明是哪一群用户直接促成官方决定，更不能杜撰请愿人数或具体修订日。
