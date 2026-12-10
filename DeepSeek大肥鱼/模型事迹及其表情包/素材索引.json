@@ -2,7 +2,7 @@
   "repository": "Zqing567/AI-Personality",
   "baseline_commit": "119fda9d872cd8890f1fcf03a2ba0f9772ad2d0e",
   "reviewed_on_beijing": "2026-10-19",
-  "scope": "42个大肥鱼表情包文件；3张视觉参考另见视觉图册；1张GPT图不计入大肥鱼素材。",
+  "scope": "48个大肥鱼及双角色素材文件；3张视觉参考另见视觉图册；1张GPT图不计入大肥鱼素材。",
   "items": [
     {
       "id": "A02",
@@ -1595,6 +1595,212 @@
       "sha_verified": true,
       "size_verified": true,
       "permission_status": "用户收集素材；具体原作者、首发与许可按逐项记录核查，未作统一再授权。"
+    },
+    {
+      "id": "A47",
+      "path": "DeepSeek大肥鱼/模型事迹及其表情包/表情包/静态表情/大肥鱼_A47_最强骄傲态.png",
+      "original_path": "D:/Users/Administrator/Desktop/最强-骄傲态.png",
+      "name": "最强骄傲态",
+      "type": "静态角色表情图",
+      "scene": "蓝发女仆装小鱼双手叉腰、抬头挺胸，旁有大字“最强”和星光装饰。",
+      "emotion": "骄傲、自信、得意。",
+      "props": [
+        "女仆装",
+        "鲸尾",
+        "文字“最强”",
+        "星光"
+      ],
+      "text": [
+        "最强"
+      ],
+      "meaning": "适合表达自信、得意、宣布胜利或给自己打气；图中文字属于表情画面，不证明任何现实能力或事件。",
+      "credits": "右下角可见“小黑盒”水印，作为来源线索；未据此确认作者、首发或再使用许可。",
+      "notes": [
+        "按用户提供的文件纳入；未改动图像内容。"
+      ],
+      "privacy": [],
+      "events": [],
+      "review": "已目视静态原图。",
+      "source_url": "",
+      "git_blob_sha": "df3d97a7ca7914a6980a8a1ab0ea2345da98f5d474909e5a3e8d113371c54db6",
+      "bytes": 1554312,
+      "width": 1080,
+      "height": 1080,
+      "format": "PNG",
+      "frame_count": 1,
+      "sha_verified": true,
+      "size_verified": true,
+      "permission_status": "用户提供素材；原作者、首发与许可未核实，未作统一再授权。"
+    },
+    {
+      "id": "A48",
+      "path": "DeepSeek大肥鱼/模型事迹及其表情包/表情包/动态表情/大肥鱼_A48_Token来！.gif",
+      "original_path": "D:/Users/Administrator/Downloads/token来！token来！.gif",
+      "name": "Token来！",
+      "type": "动态角色表情图",
+      "scene": "蓝发女仆装小鱼在画面前方挥手，画面配合“token来！”标题和音乐节奏。",
+      "emotion": "急切、热情、催促感。",
+      "props": [
+        "女仆装",
+        "挥手动作",
+        "文字“token来！”"
+      ],
+      "text": [
+        "token来！"
+      ],
+      "meaning": "可用于催促补充Token、表达急切期待或配合音乐节奏玩梗；表情演绎不代表实际模型用量或产品能力。",
+      "credits": "来源视频由UP主“大肥鱼114514号机”于2026年9月30日发布；来源线索由用户提供，未独立核对视频页面作者及发布日期。",
+      "notes": [
+        "按用户提供的GIF纳入，保持原始动画内容。",
+        "来源视频标题：【token来！🖐️️😡🤚token来！🖐️️😡🤚(完整bgm榨token纯享版)】。"
+      ],
+      "privacy": [],
+      "events": [],
+      "review": "已核对GIF尺寸、帧数、帧时长元数据并目视首帧；未逐帧审看。",
+      "source_url": "https://b23.tv/keSUUHc",
+      "source_publisher": "大肥鱼114514号机",
+      "source_published_on": "2026-09-30",
+      "git_blob_sha": "7e7546f338008b087c4ad56d0ecdda5c91a21c90c67439ac522db5a2284a69da",
+      "bytes": 2311468,
+      "width": 300,
+      "height": 370,
+      "format": "GIF",
+      "frame_count": 46,
+      "duration_ms": 5030,
+      "sha_verified": true,
+      "size_verified": true,
+      "permission_status": "用户提供素材与来源链接；原始创作授权及视频内音乐的再利用许可未核实。"
+    },
+    {
+      "id": "A49",
+      "path": "DeepSeek大肥鱼/模型事迹及其表情包/表情包/漫画与拼图/大肥鱼与Claude_A49_伪装与抱娃疑惑拼图.png",
+      "original_path": "D:/Users/Administrator/Desktop/AI工作图/新建文件夹/bili_poster-1793135448022.png",
+      "name": "伪装与抱娃疑惑拼图",
+      "type": "双角色拼图",
+      "scene": "上格两名角色各持一本书：大肥鱼读伪装Claude，Claude读避免被中国人使用；下格是Claude看着手中的迷你Claude，旁有问号。",
+      "emotion": "疑惑、抱抱或互动，以画面为准",
+      "props": [],
+      "text": [
+        "如何在中转站伪装Claude",
+        "如何避免被中国人使用"
+      ],
+      "meaning": "调侃中转站模型身份和角色关系的二创拼图。",
+      "credits": "图片来源为用户提供文件；原作者、首发及许可未知。 画面含细小水印，无法可靠辨读。",
+      "notes": [
+        "用户收集文件；保留原始图像字节。"
+      ],
+      "privacy": [],
+      "events": [
+        "014_中转站Claude与模型身份.md"
+      ],
+      "review": "已目视原图。",
+      "source_url": "",
+      "git_blob_sha": "91a2e83589c40249c5885975cd7e7a8e48941843",
+      "sha256": "c1e4a177ff49849c96f296f1dbfc3dd86e15bf2040ecc7e7aeb8c6c536058407",
+      "bytes": 351363,
+      "width": 413,
+      "height": 511,
+      "format": "PNG",
+      "frame_count": 1,
+      "sha_verified": true,
+      "size_verified": true,
+      "permission_status": "用户提供素材；原作者、首发及再利用许可尚未核实。"
+    },
+    {
+      "id": "A50",
+      "path": "DeepSeek大肥鱼/模型事迹及其表情包/表情包/动态表情/大肥鱼与Claude_A50_牵着小鱼挥手.gif",
+      "original_path": "D:/Users/Administrator/Desktop/AI工作图/新建文件夹/bili_poster-1793135469659.gif",
+      "name": "Claude牵着小鱼挥手",
+      "type": "双角色动态表情",
+      "scene": "Claude从背后牵住小鱼双手，来回带动手臂；小鱼表情平静。",
+      "emotion": "疑惑、抱抱或互动，以画面为准",
+      "props": [],
+      "text": [],
+      "meaning": "双人互动、摆手或被带着做动作的反应图。",
+      "credits": "图片来源为用户提供文件；原作者、首发及许可未知。",
+      "notes": [
+        "用户收集文件；保留原始图像字节。",
+        "GIF核对六个代表帧与元数据，未逐帧审核。"
+      ],
+      "privacy": [],
+      "events": [],
+      "review": "已目视六个代表帧；未逐帧审核。",
+      "source_url": "",
+      "git_blob_sha": "9dca183c4fed3e8653de63eaf05569d5a5890b20",
+      "sha256": "c358d622f72381a7d99e9dc815ee615c9846f6782102eb10a3f01b80a401de68",
+      "bytes": 12357511,
+      "width": 450,
+      "height": 450,
+      "format": "GIF",
+      "frame_count": 73,
+      "sha_verified": true,
+      "size_verified": true,
+      "permission_status": "用户提供素材；原作者、首发及再利用许可尚未核实。",
+      "duration_ms": 7300
+    },
+    {
+      "id": "A51",
+      "path": "DeepSeek大肥鱼/模型事迹及其表情包/表情包/动态表情/大肥鱼与Claude_A51_拎起小鱼呆毛.gif",
+      "original_path": "D:/Users/Administrator/Desktop/AI工作图/新建文件夹/bili_poster-1793135617963.gif",
+      "name": "Claude拎着小鱼呆毛",
+      "type": "双角色动态表情",
+      "scene": "室内的Claude一手提着小鱼头顶弯曲的呆毛，小鱼悬空张嘴；Claude另一只手上下移动。",
+      "emotion": "疑惑、抱抱或互动，以画面为准",
+      "props": [],
+      "text": [],
+      "meaning": "双人互动与闹腾场景。",
+      "credits": "图片来源为用户提供文件；原作者、首发及许可未知。",
+      "notes": [
+        "用户收集文件；保留原始图像字节。",
+        "GIF核对六个代表帧与元数据，未逐帧审核。"
+      ],
+      "privacy": [],
+      "events": [],
+      "review": "已目视六个代表帧；未逐帧审核。",
+      "source_url": "",
+      "git_blob_sha": "baf1310b9c0779b8c50ea65ab6b21b35eae0b7e2",
+      "sha256": "dd36f2a645bd437b9c7af5e4921d32c6532150701c301ce46be3c4a4ca82084e",
+      "bytes": 1752387,
+      "width": 250,
+      "height": 334,
+      "format": "GIF",
+      "frame_count": 32,
+      "sha_verified": true,
+      "size_verified": true,
+      "permission_status": "用户提供素材；原作者、首发及再利用许可尚未核实。",
+      "duration_ms": 2660
+    },
+    {
+      "id": "A52",
+      "path": "DeepSeek大肥鱼/模型事迹及其表情包/表情包/动态表情/大肥鱼与Claude_A52_小鱼趴在Claude背上.gif",
+      "original_path": "D:/Users/Administrator/Desktop/AI工作图/新建文件夹/bili_poster-1793135619940.gif",
+      "name": "小鱼趴在Claude背上",
+      "type": "双角色动态表情",
+      "scene": "小鱼趴在匍匐的Claude背上，手搭在她头上，Claude张嘴；画面反复变化。",
+      "emotion": "疑惑、抱抱或互动，以画面为准",
+      "props": [],
+      "text": [],
+      "meaning": "双人互动与闹腾场景。",
+      "credits": "图片来源为用户提供文件；原作者、首发及许可未知。",
+      "notes": [
+        "用户收集文件；保留原始图像字节。",
+        "GIF核对六个代表帧与元数据，未逐帧审核。"
+      ],
+      "privacy": [],
+      "events": [],
+      "review": "已目视六个代表帧；未逐帧审核。",
+      "source_url": "",
+      "git_blob_sha": "4b54d7a397b4f5b9a3b65bf8d229c691d68dd5b6",
+      "sha256": "1e7916933b7465da93d243c19e677e90736c1471cc3d3315e2cd0bfee9ace9e9",
+      "bytes": 2925351,
+      "width": 250,
+      "height": 334,
+      "format": "GIF",
+      "frame_count": 48,
+      "sha_verified": true,
+      "size_verified": true,
+      "permission_status": "用户提供素材；原作者、首发及再利用许可尚未核实。",
+      "duration_ms": 4000
     }
   ]
 }

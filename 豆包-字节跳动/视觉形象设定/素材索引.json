@@ -1,0 +1,20 @@
+{
+  "model": "doubao",
+  "archived_on": "2026-12-01",
+  "basis": "按 AI娘角色识别包 标准保留经典黑短发全身参考为主形象",
+  "items": [
+    {
+      "kind": "社区生成的经典短发全身参考",
+      "path": "豆包-字节跳动/视觉形象设定/社区参考/豆包经典短发-衍生全身.jpg",
+      "creator": "shuaizenge／ai-girls",
+      "source_page": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/doubao/README.md",
+      "acquisition_url": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/doubao/generated/doubao-fullbody.jpg",
+      "permission": "对照官方头像生成，只作形象参考。角色和商标权利仍归豆包 / 字节跳动。不视为官方设定，也不视为开放许可。",
+      "width": 720,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 116004,
+      "sha256": "5b52f8e147abac0abc8c8f557445237090d6c22b98d1bd9ac99c5469aa03fafa"
+    }
+  ]
+}

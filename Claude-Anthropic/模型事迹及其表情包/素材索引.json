@@ -1,0 +1,121 @@
+{
+  "scope": "Claude静态表情3项及大肥鱼与Claude共用素材4项；共用素材不重复保存。",
+  "items": [
+    {
+      "id": "C01",
+      "path": "Claude-Anthropic/模型事迹及其表情包/表情包/静态表情/Claude_C01_捧着迷你Claude疑惑.png",
+      "original_path": "D:/Users/Administrator/Desktop/AI工作图/新建文件夹/bili_poster-1793135451530.png",
+      "name": "捧着迷你Claude疑惑",
+      "type": "Claude静态表情",
+      "scene": "Claude双手捧着迷你Claude，身旁有问号。",
+      "emotion": "疑惑、抱抱或互动，以画面为准",
+      "props": [],
+      "text": [],
+      "meaning": "疑惑、打量、发现小娃。",
+      "credits": "图片来源为用户提供文件；原作者、首发及许可未知。",
+      "notes": [
+        "用户收集文件；保留原始图像字节。"
+      ],
+      "privacy": [],
+      "events": [],
+      "review": "已目视原图。",
+      "source_url": "",
+      "git_blob_sha": "aec0c7ae71c08d4e3fcc473a2244f3fdf87d2036",
+      "sha256": "418f23ca0bb263662473e6a4a59a0a47d8a922dcbc5b64e967e85173231e60b2",
+      "bytes": 1309970,
+      "width": 1080,
+      "height": 1080,
+      "format": "PNG",
+      "frame_count": 1,
+      "sha_verified": true,
+      "size_verified": true,
+      "permission_status": "用户提供素材；原作者、首发及再利用许可尚未核实。"
+    },
+    {
+      "id": "C02",
+      "path": "Claude-Anthropic/模型事迹及其表情包/表情包/静态表情/Claude_C02_抱住迷你Claude转头.png",
+      "original_path": "D:/Users/Administrator/Desktop/AI工作图/新建文件夹/bili_poster-1793135453733.png",
+      "name": "抱住迷你Claude转头",
+      "type": "Claude静态表情",
+      "scene": "Claude把迷你Claude抱在胸前，转头看向一旁，周围有动作线。",
+      "emotion": "疑惑、抱抱或互动，以画面为准",
+      "props": [],
+      "text": [],
+      "meaning": "抱紧、警觉或回头回应。",
+      "credits": "图片来源为用户提供文件；原作者、首发及许可未知。",
+      "notes": [
+        "用户收集文件；保留原始图像字节。"
+      ],
+      "privacy": [],
+      "events": [],
+      "review": "已目视原图。",
+      "source_url": "",
+      "git_blob_sha": "15697c77173487531014b02a8119fe66aacae90a",
+      "sha256": "0c298ed46ef6ff47a424ac6cf3742181f45670ebeb6133c78a34292a57ccb21b",
+      "bytes": 1371227,
+      "width": 1080,
+      "height": 1080,
+      "format": "PNG",
+      "frame_count": 1,
+      "sha_verified": true,
+      "size_verified": true,
+      "permission_status": "用户提供素材；原作者、首发及再利用许可尚未核实。"
+    },
+    {
+      "id": "C03",
+      "path": "Claude-Anthropic/模型事迹及其表情包/表情包/静态表情/Claude_C03_开心抱紧迷你Claude.png",
+      "original_path": "D:/Users/Administrator/Desktop/AI工作图/新建文件夹/bili_poster-1793135455889.png",
+      "name": "开心抱紧迷你Claude",
+      "type": "Claude静态表情",
+      "scene": "Claude闭眼微笑，抱紧也在笑的迷你Claude，旁有爱心。",
+      "emotion": "疑惑、抱抱或互动，以画面为准",
+      "props": [],
+      "text": [],
+      "meaning": "开心、喜爱、抱抱。",
+      "credits": "图片来源为用户提供文件；原作者、首发及许可未知。",
+      "notes": [
+        "用户收集文件；保留原始图像字节。"
+      ],
+      "privacy": [],
+      "events": [],
+      "review": "已目视原图。",
+      "source_url": "",
+      "git_blob_sha": "50314a444a533f68b3006d40ac419cf77e953b15",
+      "sha256": "31944b43d488d5584784567e9cd78294752f3c5d926382f3fea3d1560133b18d",
+      "bytes": 1554753,
+      "width": 1080,
+      "height": 1080,
+      "format": "PNG",
+      "frame_count": 1,
+      "sha_verified": true,
+      "size_verified": true,
+      "permission_status": "用户提供素材；原作者、首发及再利用许可尚未核实。"
+    }
+  ],
+  "shared_items": [
+    {
+      "id": "A49",
+      "path": "DeepSeek大肥鱼/模型事迹及其表情包/表情包/漫画与拼图/大肥鱼与Claude_A49_伪装与抱娃疑惑拼图.png",
+      "name": "伪装与抱娃疑惑拼图",
+      "owner_index": "DeepSeek大肥鱼/模型事迹及其表情包/素材索引.json"
+    },
+    {
+      "id": "A50",
+      "path": "DeepSeek大肥鱼/模型事迹及其表情包/表情包/动态表情/大肥鱼与Claude_A50_牵着小鱼挥手.gif",
+      "name": "Claude牵着小鱼挥手",
+      "owner_index": "DeepSeek大肥鱼/模型事迹及其表情包/素材索引.json"
+    },
+    {
+      "id": "A51",
+      "path": "DeepSeek大肥鱼/模型事迹及其表情包/表情包/动态表情/大肥鱼与Claude_A51_拎起小鱼呆毛.gif",
+      "name": "Claude拎着小鱼呆毛",
+      "owner_index": "DeepSeek大肥鱼/模型事迹及其表情包/素材索引.json"
+    },
+    {
+      "id": "A52",
+      "path": "DeepSeek大肥鱼/模型事迹及其表情包/表情包/动态表情/大肥鱼与Claude_A52_小鱼趴在Claude背上.gif",
+      "name": "小鱼趴在Claude背上",
+      "owner_index": "DeepSeek大肥鱼/模型事迹及其表情包/素材索引.json"
+    }
+  ]
+}

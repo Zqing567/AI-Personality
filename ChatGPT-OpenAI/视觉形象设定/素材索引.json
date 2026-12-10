@@ -1,0 +1,130 @@
+{
+  "model": "gpt",
+  "adopted_on": "2026-10-20",
+  "basis": "用户本轮提供的主流造型参考",
+  "items": [
+    {
+      "id": "V01",
+      "kind": "user_portrait",
+      "path": "ChatGPT-OpenAI/视觉形象设定/用户提供/gpt白色系龙娘正视图.png",
+      "bytes": 5691835,
+      "sha256": "3eb2aecb2b2feae639a486be36088362eebc636fa1bef6d378604ef75553af50",
+      "width": 2160,
+      "height": 3870,
+      "format": "PNG",
+      "received_on": "2026-10-20",
+      "source": "用户本轮提供",
+      "original_name": "gpt白色系龙娘正视图.png",
+      "source_local_path": "D:/Users/Administrator/Downloads/gpt白色系龙娘正视图.png",
+      "creator": "未核实该具体文件的作者／再制者",
+      "permission_status": "用户提供用于本仓库参考；具体原帖和标准许可证待核",
+      "notes": [
+        "用户指定的当前视觉参考；不从外观推断细化性格。"
+      ]
+    },
+    {
+      "id": "V02",
+      "kind": "user_turnaround",
+      "path": "ChatGPT-OpenAI/视觉形象设定/用户提供/GPT龙娘三视图.png",
+      "bytes": 3042341,
+      "sha256": "3f03ee1ac0d747ad43970dbfbc4b446db40ec780e21da162e9a9fdfdb3e25355",
+      "width": 2048,
+      "height": 1152,
+      "format": "PNG",
+      "received_on": "2026-10-20",
+      "source": "用户本轮提供",
+      "original_name": "GPT龙娘三视图.jpg",
+      "source_local_path": "D:/Users/Administrator/Downloads/GPT龙娘三视图.jpg",
+      "creator": "未核实该具体文件的作者／再制者",
+      "permission_status": "用户提供用于本仓库参考；具体原帖和标准许可证待核",
+      "notes": [
+        "原始字节保留；三视图原后缀 .jpg 与实际 PNG 编码不符，入库仅改为 .png。"
+      ]
+    },
+    {
+      "id": "V03",
+      "kind": "original_portrait",
+      "path": "ChatGPT-OpenAI/视觉形象设定/上游匹配参考/zipzippipe-pixiv-148186519-p03.jpg",
+      "bytes": 9828690,
+      "sha256": "c47948cd25efcf7ad4a5179288c8452445d57d6dfc379fb27ab6e809a6970157",
+      "width": 3072,
+      "height": 5504,
+      "format": "JPEG",
+      "upstream_repository": "https://github.com/shuaizenge/ai-girls",
+      "upstream_commit": "71defe761164407514c1db9bac582d74eab4cdac",
+      "upstream_path": "characters/gpt/adult/zipzippipe-pixiv-148186519-p03.jpg",
+      "upstream_file_url": "https://github.com/shuaizenge/ai-girls/blob/71defe761164407514c1db9bac582d74eab4cdac/characters/gpt/adult/zipzippipe-pixiv-148186519-p03.jpg",
+      "creators_as_recorded_by_upstream": [
+        "ZipZipPipe"
+      ],
+      "source_page_number": 4,
+      "source_timestamp_seconds": null,
+      "upstream_license_record": {
+        "status": "author_sharing_statement",
+        "identifier": null,
+        "evidence_url": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+        "note": "作者说明作品开放分享与再创作，未核实这些角色适用统一标准许可证，不推断为 CC0 / MIT。"
+      },
+      "review": "已对照用户立绘目视核对：同一设计线；Q版为视频完整展示截帧，非原始Q版立绘文件。",
+      "downloaded_on": "2026-10-20",
+      "sha256_matches_upstream": true,
+      "source_record_as_reported_by_upstream": {
+        "title": "ZipZipPipe《AI娘化》",
+        "page_url": "https://www.pixiv.net/artworks/148186519",
+        "author": "ZipZipPipe",
+        "author_id": "18604994",
+        "author_url": "https://www.pixiv.net/users/18604994",
+        "published_at": "2026-08-09T01:18:00+09:00",
+        "accessed_on": "2026-10-01",
+        "kind": "author_original_collection",
+        "note": "通过作者作品的 pages 接口取得 original 文件，原字节保存。此为公开合集收录日期，不能据此认定为角色首次设计日期。",
+        "record_context": "以下来源记录和说明来自上游 catalog；其中“本仓库”指 shuaizenge/ai-girls。"
+      }
+    },
+    {
+      "id": "V04",
+      "kind": "video_frame_reference",
+      "path": "ChatGPT-OpenAI/视觉形象设定/上游匹配参考/zipzippipe-BV1tE9XBbErS-23s.png",
+      "bytes": 1108711,
+      "sha256": "90606f78f5c8ee76c3547c0df2999ba145cdb50bef25e7fc6a8a6c3ecc4ee4d5",
+      "width": 720,
+      "height": 1280,
+      "format": "PNG",
+      "upstream_repository": "https://github.com/shuaizenge/ai-girls",
+      "upstream_commit": "71defe761164407514c1db9bac582d74eab4cdac",
+      "upstream_path": "characters/gpt/chibi/zipzippipe-BV1tE9XBbErS-23s.png",
+      "upstream_file_url": "https://github.com/shuaizenge/ai-girls/blob/71defe761164407514c1db9bac582d74eab4cdac/characters/gpt/chibi/zipzippipe-BV1tE9XBbErS-23s.png",
+      "creators_as_recorded_by_upstream": [
+        "ZipZipPipe"
+      ],
+      "source_page_number": null,
+      "source_timestamp_seconds": 23,
+      "upstream_license_record": {
+        "status": "author_sharing_statement",
+        "identifier": null,
+        "evidence_url": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+        "note": "作者说明作品开放分享与再创作，未核实这些角色适用统一标准许可证，不推断为 CC0 / MIT。"
+      },
+      "review": "已对照用户立绘目视核对：同一设计线；Q版为视频完整展示截帧，非原始Q版立绘文件。",
+      "downloaded_on": "2026-10-20",
+      "sha256_matches_upstream": true,
+      "source_record_as_reported_by_upstream": {
+        "title": "ZipZipPipe《大AI和小AI们》",
+        "page_url": "https://www.bilibili.com/video/BV1tE9XBbErS/",
+        "author": "ZipZipPipe",
+        "author_id": "4168597",
+        "author_url": "https://space.bilibili.com/4168597",
+        "published_at": "2026-05-02T18:50:13+08:00",
+        "accessed_on": "2026-10-01",
+        "kind": "author_video",
+        "video_resolution": [
+          720,
+          1280
+        ],
+        "video_sha256": "90422b16e63a2c0ec410fa3a19930120baff8f1d6446b45c060d2eaa02ddb70f",
+        "note": "作者在简介中说明包含九款 AI 的大、小两种设计。本仓库仅收录需求中的八款。Q版为原视频清晰展示时刻的完整截帧，未裁切、未放大、未重绘；不是原始图像文件。",
+        "record_context": "以下来源记录和说明来自上游 catalog；其中“本仓库”指 shuaizenge/ai-girls。"
+      }
+    }
+  ]
+}

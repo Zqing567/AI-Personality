@@ -1,0 +1,35 @@
+{
+  "model": "kimi",
+  "archived_on": "2026-11-30",
+  "basis": "有原作者与社区传播证据的候选视觉参考",
+  "items": [
+    {
+      "kind": "作者发布立绘",
+      "path": "Kimi-月之暗面/视觉形象设定/社区参考/zipzippipe-pixiv-148186519-p05.jpg",
+      "creator": "ZipZipPipe",
+      "source_page": "https://www.pixiv.net/artworks/148186519",
+      "source_locator": "Pixiv 合集第 6 张",
+      "acquisition_url": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/kimi/adult/zipzippipe-pixiv-148186519-p05.jpg",
+      "permission": "作者公开说明可分享图片与再创作，未见该文件单独的标准许可证。",
+      "width": 1152,
+      "height": 2048,
+      "format": "JPEG",
+      "bytes": 2161152,
+      "sha256": "14eb96127c1c7233d3b649f946decdfd8eebb169da2b357b928dd301624186a7"
+    },
+    {
+      "kind": "作者发布三视图",
+      "path": "Kimi-月之暗面/视觉形象设定/社区参考/zipzippipe-1238267551429951496-05.png",
+      "creator": "ZipZipPipe",
+      "source_page": "https://www.bilibili.com/opus/1238267551429951496",
+      "source_locator": "原帖第 5 张",
+      "acquisition_url": "https://i0.hdslb.com/bfs/new_dyn/7d7c8aab2953d90fe603b96faf2fc95c4168597.png",
+      "permission": "作者在该动态说明发布供大家使用，未见逐图标准许可证。",
+      "width": 2560,
+      "height": 1440,
+      "format": "PNG",
+      "bytes": 4549351,
+      "sha256": "117e6cc9bafdfdc9a394858a3045d8349ce621cdec1c23ff341e0c852a38b3d2"
+    }
+  ]
+}

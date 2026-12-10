@@ -1,0 +1,35 @@
+{
+  "model": "glm",
+  "archived_on": "2026-11-30",
+  "basis": "有原作者与社区传播证据的候选视觉参考",
+  "items": [
+    {
+      "kind": "作者发布立绘",
+      "path": "GLM-智谱/视觉形象设定/社区参考/zipzippipe-pixiv-148186519-p06.jpg",
+      "creator": "ZipZipPipe",
+      "source_page": "https://www.pixiv.net/artworks/148186519",
+      "source_locator": "Pixiv 合集第 7 张",
+      "acquisition_url": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/glm/adult/zipzippipe-pixiv-148186519-p06.jpg",
+      "permission": "作者公开说明可分享图片与再创作，未见该文件单独的标准许可证。",
+      "width": 1152,
+      "height": 2048,
+      "format": "JPEG",
+      "bytes": 1317520,
+      "sha256": "b15ddcb0cc9308087182da75e65e77b3ed14b8d20278b36f76e4712d2df965b8"
+    },
+    {
+      "kind": "作者发布三视图",
+      "path": "GLM-智谱/视觉形象设定/社区参考/zipzippipe-1238267551429951496-04.png",
+      "creator": "ZipZipPipe",
+      "source_page": "https://www.bilibili.com/opus/1238267551429951496",
+      "source_locator": "原帖第 4 张",
+      "acquisition_url": "https://i0.hdslb.com/bfs/new_dyn/ee24e8cba1e733f5c7d8a6401f59faa64168597.png",
+      "permission": "作者在该动态说明发布供大家使用，未见逐图标准许可证。",
+      "width": 2560,
+      "height": 1440,
+      "format": "PNG",
+      "bytes": 4327072,
+      "sha256": "a98e47006de9fb4fc447a72bc25c409cf2ca6937627b71ce10f2948ce0e9b3a5"
+    }
+  ]
+}

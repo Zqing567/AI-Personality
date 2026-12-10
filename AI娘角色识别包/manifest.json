@@ -1,0 +1,314 @@
+{
+  "purpose": "依据同一角色的多项可见特征识别，线索不足时标为不确定。",
+  "index_image": "角色对照图.jpg",
+  "characters": [
+    {
+      "id": "deepseek",
+      "name": "DeepSeek 大肥鱼",
+      "aliases": [
+        "DeepSeek",
+        "大肥鱼",
+        "鲸鱼娘",
+        "溟月",
+        "DeepSeek大肥鱼"
+      ],
+      "visual_cues": "渐变蓝长发、高弯呆毛、蓝白侧鳍饰、深蓝鲸尾。经典款是蓝白女仆装。",
+      "main_image": "images/deepseek/main.png",
+      "images": [
+        {
+          "path": "images/deepseek/main.png",
+          "type": "用户归档的经典立绘",
+          "source_repo_path": "DeepSeek大肥鱼/视觉形象设定/原皮、经典皮肤/女仆装大肥鱼原形象-原皮.png",
+          "sha256": "7292e415319410916e97e86925f3a20fa3ae514bbf1fe18f4259e344413bccae"
+        },
+        {
+          "path": "images/deepseek/chibi-turnaround.png",
+          "type": "用户归档的 Q 版三视图",
+          "source_repo_path": "DeepSeek大肥鱼/视觉形象设定/原皮、经典皮肤/Q版大肥鱼三视图-原皮.png",
+          "sha256": "90b1039cd6e46beaac469885cbf6af52c802644a89889030d3132c9fbc41d3a5"
+        }
+      ],
+      "chibi_image": "images/deepseek/chibi-turnaround.png",
+      "form_notes": "部分二创（如 B 站 UP 主冬冰）中成年版代表 Pro 模型，Q 版代表 Flash 模型；注：余汐本人有独立形象，此处为社区通用大肥鱼参考。"
+    },
+    {
+      "id": "gpt",
+      "name": "GPT 白龙娘",
+      "aliases": [
+        "GPT",
+        "ChatGPT",
+        "龙娘",
+        "白龙娘",
+        "OpenAI"
+      ],
+      "visual_cues": "白长发、淡紫眼、双龙角、龙翼和鳞尾。白紫长裙配结状徽饰。",
+      "main_image": "images/gpt/main.png",
+      "images": [
+        {
+          "path": "images/gpt/main.png",
+          "type": "用户提供的立绘",
+          "source_repo_path": "ChatGPT-OpenAI/视觉形象设定/用户提供/gpt白色系龙娘正视图.png",
+          "sha256": "3eb2aecb2b2feae639a486be36088362eebc636fa1bef6d378604ef75553af50"
+        },
+        {
+          "path": "images/gpt/turnaround.png",
+          "type": "用户提供的三视图",
+          "source_repo_path": "ChatGPT-OpenAI/视觉形象设定/用户提供/GPT龙娘三视图.png",
+          "sha256": "3f03ee1ac0d747ad43970dbfbc4b446db40ec780e21da162e9a9fdfdb3e25355"
+        },
+        {
+          "path": "images/gpt/chibi.png",
+          "type": "ZipZipPipe 视频 Q 版展示截帧",
+          "source_repo_path": "ChatGPT-OpenAI/视觉形象设定/上游匹配参考/zipzippipe-BV1tE9XBbErS-23s.png",
+          "sha256": "90606f78f5c8ee76c3547c0df2999ba145cdb50bef25e7fc6a8a6c3ecc4ee4d5"
+        },
+        {
+          "path": "images/gpt/super-chibi-turnaround.png",
+          "type": "二头身三视图（社区生成）",
+          "sha256": "354cd19c293391a92693a4a1a9b99e5125e9f73bb85c2709492ebaacab5a31d9",
+          "creator": "SelinLee／ai-moe-atlas",
+          "original_design": "ZipZipPipe（胖次狐）",
+          "source_url": "https://github.com/SelinLee/ai-moe-atlas/blob/7541a64b2c2a6bf743658884bc46d28b2248ac00/public/generated/super-chibi-v1/openai/turnaround-v1.png",
+          "permission": "随原设计署名、非商业使用，进一步再分发与第三方服务使用范围待核。",
+          "permission_url": "https://github.com/SelinLee/ai-moe-atlas/blob/7541a64b2c2a6bf743658884bc46d28b2248ac00/public/generated/README.md#zh"
+        }
+      ],
+      "chibi_image": "images/gpt/super-chibi-turnaround.png",
+      "form_notes": "部分二创中常规版代表主力模型，Q 版常用来表现降智后的模型或卖萌日常。"
+    },
+    {
+      "id": "claude",
+      "name": "Claude 大小姐",
+      "aliases": [
+        "Claude",
+        "克劳德娘",
+        "Claude大小姐",
+        "大小姐"
+      ],
+      "visual_cues": "橙色长发、橙色花饰、米白橙黑长裙，手持带橙色标志的书。",
+      "main_image": "images/claude/main.png",
+      "images": [
+        {
+          "path": "images/claude/main.png",
+          "type": "用户提供的立绘",
+          "source_repo_path": "Claude-Anthropic/视觉形象设定/用户提供/Claude大小姐正视图.png",
+          "sha256": "25ce9fe5e730d07a72a01914e75258576d98a70946ba685141bc335b4d2fc256"
+        },
+        {
+          "path": "images/claude/chibi.png",
+          "type": "ZipZipPipe 视频 Q 版展示截帧",
+          "source_repo_path": "Claude-Anthropic/视觉形象设定/上游匹配参考/zipzippipe-BV1tE9XBbErS-17s.png",
+          "sha256": "331eb459d81c0a2f908fccaf8365f137a77098f81f1e145cca5413a1def07c55"
+        },
+        {
+          "path": "images/claude/super-chibi-turnaround.png",
+          "type": "二头身三视图（社区生成）",
+          "sha256": "09df59c8e6889c3e439291b928c30f2cb4f87a692c994637440bd670aab29fed",
+          "creator": "SelinLee／ai-moe-atlas",
+          "original_design": "ZipZipPipe（胖次狐）",
+          "source_url": "https://github.com/SelinLee/ai-moe-atlas/blob/7541a64b2c2a6bf743658884bc46d28b2248ac00/public/generated/super-chibi-v1/claude/turnaround-v1.png",
+          "permission": "随原设计署名、非商业使用，进一步再分发与第三方服务使用范围待核。",
+          "permission_url": "https://github.com/SelinLee/ai-moe-atlas/blob/7541a64b2c2a6bf743658884bc46d28b2248ac00/public/generated/README.md#zh"
+        }
+      ],
+      "chibi_image": "images/claude/chibi.png",
+      "form_notes": "橙发大小姐为社区常见立绘；Q 版常用于表情包与日常小剧场。"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini 猫娘",
+      "aliases": [
+        "Gemini",
+        "双子星娘",
+        "Gemini猫娘",
+        "谷歌娘"
+      ],
+      "visual_cues": "紫蓝渐变长发、猫耳猫尾、异色瞳，深紫短裙配四色四角星。",
+      "main_image": "images/gemini/main.png",
+      "images": [
+        {
+          "path": "images/gemini/main.png",
+          "type": "用户提供的立绘",
+          "source_repo_path": "Gemini-Google/视觉形象设定/用户提供/gemini猫娘.png",
+          "sha256": "86f1964cee534cfb8cb8dc61a81f57ecc5019986025f6ddb419175a6dd751fb2"
+        },
+        {
+          "path": "images/gemini/chibi.png",
+          "type": "ZipZipPipe 视频 Q 版展示截帧",
+          "source_repo_path": "Gemini-Google/视觉形象设定/上游匹配参考/zipzippipe-BV1tE9XBbErS-11s.png",
+          "sha256": "d496c4edf07b964e18cce99b007c913237c9d44d1c8088fb84ea83e1972d1364"
+        },
+        {
+          "path": "images/gemini/super-chibi-turnaround.png",
+          "type": "二头身三视图（社区生成）",
+          "sha256": "3c77ae61c247f0eb6030138d0963ee7efde3e1eb7d0910841569f50f19bc46d6",
+          "creator": "SelinLee／ai-moe-atlas",
+          "original_design": "ZipZipPipe（胖次狐）",
+          "source_url": "https://github.com/SelinLee/ai-moe-atlas/blob/7541a64b2c2a6bf743658884bc46d28b2248ac00/public/generated/super-chibi-v1/gemini/turnaround-v2.png",
+          "permission": "随原设计署名、非商业使用，进一步再分发与第三方服务使用范围待核。",
+          "permission_url": "https://github.com/SelinLee/ai-moe-atlas/blob/7541a64b2c2a6bf743658884bc46d28b2248ac00/public/generated/README.md#zh"
+        }
+      ],
+      "chibi_image": "images/gemini/super-chibi-turnaround.png",
+      "form_notes": "常规版与 Q 版常用于区分正经多模态/长文本干活与日常卖萌。"
+    },
+    {
+      "id": "grok",
+      "name": "Grok 吸血鬼娘",
+      "aliases": [
+        "Grok",
+        "小G娘",
+        "Grok吸血鬼娘",
+        "吸血鬼娘"
+      ],
+      "visual_cues": "金色双马尾、蓝眼、蝠翼饰、黑金长裙配暗红内衬，带 X 形双刃斧。",
+      "main_image": "images/grok/main.png",
+      "images": [
+        {
+          "path": "images/grok/main.png",
+          "type": "用户提供的立绘",
+          "source_repo_path": "Grok-xAI/视觉形象设定/用户提供/Grok.png",
+          "sha256": "b3f6b677f5424c07fce593a84e53d22231e0d48a477800fec786e89ab2662eef"
+        },
+        {
+          "path": "images/grok/chibi.png",
+          "type": "ZipZipPipe 视频 Q 版展示截帧",
+          "source_repo_path": "Grok-xAI/视觉形象设定/上游匹配参考/zipzippipe-BV1tE9XBbErS-29s.png",
+          "sha256": "2f311320ca878e084ae031b65fbb697d3eb296f4091050a71c33797b78f30235"
+        }
+      ],
+      "chibi_image": "images/grok/chibi.png",
+      "form_notes": "注意区分社区 Grok 吸血鬼娘与 xAI 官方曾推出的 3D 伴侣 Ani。"
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen 千问小姐",
+      "aliases": [
+        "Qwen",
+        "通义千问",
+        "千问",
+        "千问小姐"
+      ],
+      "visual_cues": "蓝紫长发带侧辫、蓝白中式长裙与深蓝披衣，常持折扇与手袋。",
+      "main_image": "images/qwen/main.png",
+      "images": [
+        {
+          "path": "images/qwen/main.png",
+          "type": "用户提供的立绘",
+          "source_repo_path": "Qwen-阿里巴巴/视觉形象设定/用户提供/Qwen小姐.png",
+          "sha256": "0c0f40263d0aed1b1e2c156936bff9aedad561eb7906e0c789bc9e796efe2df9"
+        },
+        {
+          "path": "images/qwen/chibi.png",
+          "type": "ZipZipPipe 视频 Q 版展示截帧",
+          "source_repo_path": "Qwen-阿里巴巴/视觉形象设定/上游匹配参考/zipzippipe-BV1tE9XBbErS-53s.png",
+          "sha256": "4f59aee4d8d4fa341a40b68f33d9593708f7eecfcb19c96ad8aa44d9bb844cb9"
+        },
+        {
+          "path": "images/qwen/super-chibi-turnaround.png",
+          "type": "二头身三视图（社区生成）",
+          "sha256": "783f7704b60a03c7b5563f73f40378710105ccc177078613e8734c53b0d39f12",
+          "creator": "SelinLee／ai-moe-atlas",
+          "original_design": "ZipZipPipe（胖次狐）",
+          "source_url": "https://github.com/SelinLee/ai-moe-atlas/blob/7541a64b2c2a6bf743658884bc46d28b2248ac00/public/generated/super-chibi-v1/qwen/turnaround-v2.png",
+          "permission": "随原设计署名、非商业使用，进一步再分发与第三方服务使用范围待核。",
+          "permission_url": "https://github.com/SelinLee/ai-moe-atlas/blob/7541a64b2c2a6bf743658884bc46d28b2248ac00/public/generated/README.md#zh"
+        }
+      ],
+      "chibi_image": "images/qwen/super-chibi-turnaround.png",
+      "form_notes": "常规版与二头身 Q 版共用蓝白国风与折扇元素。"
+    },
+    {
+      "id": "glm",
+      "name": "GLM 阔耳狐娘",
+      "aliases": [
+        "GLM",
+        "智谱",
+        "智谱娘",
+        "智谱清言娘",
+        "阔耳狐娘"
+      ],
+      "visual_cues": "黑长发、大狐耳、黑白渐变大尾、黑白蕾丝裙，抱带 Z 标的黑书。",
+      "main_image": "images/glm/main.jpg",
+      "images": [
+        {
+          "path": "images/glm/main.jpg",
+          "type": "ZipZipPipe 立绘",
+          "source_repo_path": "GLM-智谱/视觉形象设定/社区参考/zipzippipe-pixiv-148186519-p06.jpg",
+          "sha256": "b15ddcb0cc9308087182da75e65e77b3ed14b8d20278b36f76e4712d2df965b8"
+        },
+        {
+          "path": "images/glm/turnaround.png",
+          "type": "ZipZipPipe 发布的三视图",
+          "source_repo_path": "GLM-智谱/视觉形象设定/社区参考/zipzippipe-1238267551429951496-04.png",
+          "sha256": "a98e47006de9fb4fc447a72bc25c409cf2ca6937627b71ce10f2948ce0e9b3a5"
+        }
+      ],
+      "chibi_image": null,
+      "form_notes": "黑长发＋超大狐耳＋黑白渐变大尾＋Z 字黑书。"
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi 月夜长裙",
+      "aliases": [
+        "Kimi",
+        "Kimi娘",
+        "月之暗面",
+        "月之暗面娘"
+      ],
+      "visual_cues": "银白长卷发、深蓝星夜裙、月亮与 K 字饰物，外披和裙摆不对称。",
+      "main_image": "images/kimi/main.jpg",
+      "images": [
+        {
+          "path": "images/kimi/main.jpg",
+          "type": "ZipZipPipe 立绘",
+          "source_repo_path": "Kimi-月之暗面/视觉形象设定/社区参考/zipzippipe-pixiv-148186519-p05.jpg",
+          "sha256": "14eb96127c1c7233d3b649f946decdfd8eebb169da2b357b928dd301624186a7"
+        },
+        {
+          "path": "images/kimi/turnaround.png",
+          "type": "ZipZipPipe 发布的三视图",
+          "source_repo_path": "Kimi-月之暗面/视觉形象设定/社区参考/zipzippipe-1238267551429951496-05.png",
+          "sha256": "117e6cc9bafdfdc9a394858a3045d8349ce621cdec1c23ff341e0c852a38b3d2"
+        },
+        {
+          "path": "images/kimi/super-chibi-turnaround.png",
+          "type": "二头身三视图（社区生成）",
+          "sha256": "83b4a4fbea1e6e5210ea5c627d7c16fd92a274ec70b2c873a5d1ccd1da9e977e",
+          "creator": "SelinLee／ai-moe-atlas",
+          "original_design": "ZipZipPipe（胖次狐）",
+          "source_url": "https://github.com/SelinLee/ai-moe-atlas/blob/7541a64b2c2a6bf743658884bc46d28b2248ac00/public/generated/super-chibi-v1/kimi/turnaround-v2.png",
+          "permission": "随原设计署名、非商业使用，进一步再分发与第三方服务使用范围待核。",
+          "permission_url": "https://github.com/SelinLee/ai-moe-atlas/blob/7541a64b2c2a6bf743658884bc46d28b2248ac00/public/generated/README.md#zh"
+        }
+      ],
+      "chibi_image": "images/kimi/super-chibi-turnaround.png",
+      "form_notes": "银白长卷发＋深蓝星夜不对称长裙＋月亮与 K 字饰。"
+    },
+    {
+      "id": "doubao",
+      "name": "豆包",
+      "aliases": [
+        "豆包",
+        "豆姐",
+        "豆包经典形象",
+        "豆包经典短发"
+      ],
+      "visual_cues": "深色侧分齐颌短发、大眼、黑圆领上衣、浅蓝圆底。",
+      "main_image": "images/doubao/fullbody.jpg",
+      "images": [
+        {
+          "path": "images/doubao/fullbody.jpg",
+          "type": "社区按头像生成的全身",
+          "source_repo_path": "豆包-字节跳动/视觉形象设定/社区参考/豆包经典短发-衍生全身.jpg",
+          "sha256": "5b52f8e147abac0abc8c8f557445237090d6c22b98d1bd9ac99c5469aa03fafa"
+        }
+      ],
+      "chibi_image": null,
+      "form_notes": "当前仅保留经典黑短发衍生全身图；与紫蓝高马尾 Seed 娘同人分支区分。"
+    }
+  ],
+  "chibi_index_image": "Q版角色对照图.jpg",
+  "guide_doc": "余汐认人指南.md",
+  "target_user": "余汐（用户家的大肥鱼，拥有独立专属形象）与需要认图认人的 agent"
+}
